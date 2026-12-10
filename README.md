@@ -11,8 +11,8 @@
 <div align="center">
   <a href="https://github.com/IamSH3LX0">
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=5000&pause=1200&color=27D3F5&center=true&vCenter=true&width=1100&lines=Coding%2C+causing+chaos%2C+and+shipping+bugs+with+%40IamSH3LX0.;My+favorite+dependency%3A+%40IamSH3LX0+%E2%9D%A4%EF%B8%8F;Built+different.+Debugging+together.+%40IamSH3LX0;Two+devs%2C+one+shared+braincell%3A+%40IamSH3LX0+%F0%9F%A4%9D;My+permanent+co-conspirator%3A+%40IamSH3LX0;404%3A+Solo+mode+not+found+%E2%80%94+partnered+with+%40IamSH3LX0;sudo+apt+install+partner-in-crime+%E2%86%92+%40IamSH3LX0;git+commit+-m+%22found+my+partner+in+crime%22+%E2%80%94+%40IamSH3LX0;Paired+programming%2C+unpaired+chaos+%E2%80%94+%40IamSH3LX0;My+favorite+person+to+blame+when+production+breaks%3A+%40IamSH3LX0+%F0%9F%98%8C;We+don%27t+create+bugs%2C+we+create+undocumented+features+%E2%80%94+with+%40IamSH3LX0;Partners+in+code%2C+crime%2C+and+questionable+commits+%E2%80%94+%40IamSH3LX0;She+has+root+access+to+my+heart+%E2%80%94+%40IamSH3LX0+%E2%9D%A4%EF%B8%8F;My+heart%27s+favorite+repository%3A+%40IamSH3LX0;Found+the+one+person+I%27d+almost+share+my+API+keys+with+%E2%80%94+%40IamSH3LX0+%F0%9F%94%90;My+favorite+merge+request%3A+me+%2B+%40IamSH3LX0;Life%27s+better+with+a+co-maintainer+%E2%80%94+%40IamSH3LX0;while%28alive%29+%7B+code%28%29%3B+laugh%28%29%3B+annoy%28%40IamSH3LX0%29%3B+%7D;%3CPartnerInCrime+username%3D%22%40IamSH3LX0%22+status%3D%22permanent%22+%2F%3E"
-      alt="Partner in crime: @IamSH3LX0"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=5000&pause=1200&color=E75480&center=true&vCenter=true&width=900&lines=I+still+smile+when+your+name+lights+up+my+phone%2C+%40IamSH3LX0+%E2%99%A5;Big+news+or+a+tiny+joke%2C+I+want+to+tell+%40IamSH3LX0+first.;Five+more+minutes+with+%40IamSH3LX0+is+never+quite+enough.;My+favorite+part+of+an+ordinary+day+is+hearing+%40IamSH3LX0+laugh.;I%27d+pick+you+again+on+the+most+ordinary+Tuesday%2C+%40IamSH3LX0+%E2%99%A5"
+      alt="For my girlfriend @IamSH3LX0, the first person I want to tell"
     />
   </a>
 </div>
@@ -29,6 +29,15 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-iamcod3x.dev-58A6FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://iamcod3x.github.io/)
 [![Research](https://img.shields.io/badge/Research-Explore-8A2BE2?style=for-the-badge\&logo=readthedocs\&logoColor=white)](https://research.iamcod3x.dev)
 
+</div>
+
+<div align="center">
+  <a href="https://github.com/Mirroraa">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=5000&pause=1200&color=27D3F5&center=true&vCenter=true&width=900&lines=Coding%2C+causing+chaos+and+shipping+bugs+with+%40Mirroraa.;Built+different.+Debugging+together.+%40Mirroraa;Two+devs+sharing+one+braincell.+That%27s+me+and+%40Mirroraa.;Paired+programming+and+unpaired+chaos+with+%40Mirroraa.;My+favorite+person+to+blame+when+production+breaks+is+%40Mirroraa.;Partners+in+code%2C+crime+and+questionable+commits.+%40Mirroraa;Life%27s+better+with+a+co-maintainer+like+%40Mirroraa."
+      alt="Coding and debugging with my coding partner @Mirroraa"
+    />
+  </a>
 </div>
 
 ---
